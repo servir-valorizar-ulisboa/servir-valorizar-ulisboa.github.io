@@ -71,3 +71,14 @@ html,body{max-width:100%;overflow-x:clip}img{max-width:100%;height:auto}.topline
 
 /* Separador visual entre o destaque e o cabecalho institucional */
 .news-ticker{border-bottom:3px solid #e9eee9;}
+
+/* Transição pós-eleitoral */
+.hero-continuity{font:700 17px/1.5 Manrope,sans-serif;color:#a4d7b7;margin:20px 0 0}.result-grid strong{display:block;font:800 clamp(30px,4.2vw,55px)/1.1 Manrope,sans-serif;letter-spacing:-.05em;color:#346b52}.result-grid h3{margin:12px 0 6px}.result-grid p{margin:0}.representation-detail{display:grid;grid-template-columns:1.4fr 1fr;gap:32px;margin-top:32px}.representation-detail h3{font-size:20px;margin-bottom:12px}.representation-detail p{color:var(--muted);font-size:13px}.representation-detail a{color:#346b52;font-weight:700;text-decoration:underline}.person.elected{border:2px solid #346b52}.person.elected small{display:inline-block;background:#346b52;color:white;padding:7px 9px;line-height:1.5;letter-spacing:.06em}.social-cards{display:grid;gap:14px;align-content:center}.social-cards>a{display:flex;align-items:center;gap:18px;padding:24px;background:var(--paper);border:1px solid var(--line)}.social-cards>a:hover,.social-cards>a:focus-visible{border-color:#346b52;background:#e8f0ea}.social-cards svg{width:36px;height:36px;color:#346b52;flex:none}.social-cards h3{font-size:21px}.social-cards p{font-size:13px;color:var(--muted);margin:5px 0 0}.social-cards a>span{margin-left:auto;color:#346b52;font-size:22px}@media(max-width:780px){.representation-detail{grid-template-columns:1fr;gap:18px}}
+
+/* Representante eleito: destaque horizontal, equipa em grelha abaixo. */
+.featured-representative{display:grid;grid-template-columns:minmax(160px,240px) minmax(0,1fr);gap:24px;padding:24px;margin:0 0 30px;align-items:start;background:var(--paper)}
+.featured-representative .photo{width:100%;height:auto;aspect-ratio:3/4;max-height:none}
+.featured-representative .person-info{padding:4px 0;min-width:0}
+.featured-representative .person-info h3{font-size:28px;margin-top:14px}
+.featured-representative .person-bio{font-size:14px!important;line-height:1.75}
+@media(max-width:650px){.featured-representative{grid-template-columns:1fr;gap:16px;padding:18px}.featured-representative .photo{max-width:300px;margin-inline:auto}.featured-representative .person-info h3{font-size:24px}}
